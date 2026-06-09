@@ -7,7 +7,7 @@ to help people stay updated and level up their lives.
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
 - 🤖 **AI Updates** — Latest AI tools, news & tutorials
 - 🌱 **Personal Growth** — Mindset, habits & self-improvement
@@ -29,3 +29,16 @@ to help people stay updated and level up their lives.
 ---
 
 *"Consistency beats talent when talent doesn't work consistently."*
+---
+
+## 📊 My GitHub Stats
+
+![Sandeep's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahirwarsandeep9752&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahirwarsandeep9752&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 👀 Visitor Count
+
+![Visitor Count](https://profile-counter.glitch.me/ahirwarsandeep9752/count.svg)
